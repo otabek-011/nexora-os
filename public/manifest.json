@@ -1,0 +1,27 @@
+{
+  "short_name": "Nexora OS",
+  "name": "Nexora OS — The Future of Development, Everywhere",
+  "description": "The Future of Development, Everywhere. Next-Generation Cloud Operating Environment for Professional Developers",
+  "icons": [
+    {
+      "src": "/branding/nexora-icon-64.png",
+      "type": "image/png",
+      "sizes": "64x64"
+    },
+    {
+      "src": "/branding/nexora-icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/branding/nexora-icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#080D1B",
+  "theme_color": "#080D1B",
+  "display": "standalone",
+  "orientation": "landscape"
+}
